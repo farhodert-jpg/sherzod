@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Santexnika Xizmatlari</title>
+
+    <style>
+        /* -------------------- GLOBAL -------------------- */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0b0c10;
+            color: #c5c6c7;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        section {
+            padding: 80px 10%;
+        }
+
+        h1,
+        h2,
+        h3 {
+            color: #fff;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* -------------------- NAVBAR -------------------- */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            /* padding: 15px 10%; */
+            background: rgba(20, 20, 20, 0.9);
+            z-index: 100;
+        }
+        nav div{
+            padding: 15px 10%; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+
+}
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav ul li a:hover {
+            color: #66fcf1;
+        }
+
+        /* -------------------- HERO -------------------- */
+        #hero {
+            height: 100vh;
+            background: url("https://media.istockphoto.com/id/1943217822/photo/plumbers-tool-bag-on-kitchen-counter-near-sink-space-for-text.jpg?b=1&s=1024x1024&w=0&k=20&c=S2QpenpbN-7iMvSe-44o-i43-g5sC9NSj8_A-DaDD6k=") center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            position: relative;
+        }
+
+        #hero::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.6);
+        }
+
+        #hero .content {
+            position: relative;
+            z-index: 2;
+            max-width: 600px;
+        }
+
+        #hero h1 {
+            font-size: 50px;
+        }
+
+        #hero p {
+            margin-top: 15px;
+            font-size: 18px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 12px 25px;
+            background: #66fcf1;
+            color: #000;
+            border-radius: 6px;
+            font-weight: bold;
+        }
+
+        /* -------------------- SERVICES -------------------- */
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        .service-card {
+            background: #1f2833;
+            padding: 25px;
+            border-radius: 12px;
+            transition: .3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 20px rgba(0, 255, 255, 0.2);
+        }
+
+        .service-card img {
+            width: 100%;
+        }
+
+        /* -------------------- PORTFOLIO -------------------- */
+        .portfolio {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .portfolio-item {
+            height: 220px;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .portfolio-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* -------------------- CONTACT -------------------- */
+        .contact-box {
+            background: #1f2833;
+            padding: 30px;
+            border-radius: 10px;
+            max-width: 500px;
+        }
+
+        .contact-box input,
+        .contact-box textarea {
+            width: 100%;
+            margin-top: 10px;
+            padding: 12px;
+            background: #0b0c10;
+            border: none;
+            border-radius: 6px;
+            color: #fff;
+        }
+
+        .contact-box button {
+            width: 100%;
+            margin-top: 15px;
+            padding: 12px;
+            background: #66fcf1;
+            border: none;
+            border-radius: 6px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        /* -------------------- FOOTER -------------------- */
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #aaa;
+        }
+
+        /* -------------------- MOBILE -------------------- */
+        @media (max-width: 768px) {
+            nav {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            #hero h1 {
+                font-size: 36px;
+            }
+
+            section {
+                padding: 70px 6%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div>
+            <h2>Santexnik</h2>
+            <ul>
+                <li><a href="#hero">Bosh sahifa</a></li>
+                <li><a href="#services">Xizmatlar</a></li>
+                <li><a href="#portfolio">Ishlar</a></li>
+                <li><a href="#contact">Aloqa</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="hero">
+        <div class="content">
+            <h1>Professional Santexnika Xizmatlari</h1>
+            <p>Suv quvurlari, kran, unitaz, vannalar va barcha santexnika ishlari sifatli va tez bajariladi.</p>
+            <a href="#services" class="btn">Xizmatlar</a>
+        </div>
+    </section>
+
+    <section id="services">
+        <h2>Xizmatlar</h2>
+        <div class="services">
+            <div class="service-card">
+                <img src="https://climate-master.uz/d/katyol_ustasi_toshkent.jpg" alt="">
+                <h3>katelniy qilib berish</h3>
+                <p>0 dan yaratiladi</p>
+            </div>
+            <div class="service-card">
+                <img src="https://www.ivd.ru/images/cache/2019/4/11/fit_960_530_false_crop_1200_675_0_28_q90_761021_9168526c0e.jpeg"
+                    alt="">
+                <h3>sa'nuzel qilib berish</h3>
+                <p>kran rakovina o'rnatish</p>
+            </div>
+            <div class="service-card">
+                <img src="https://img.dasreda.ru/photo-data/07cf970e-ad5a-489b-9bbc-68fa16bfa9d7/shutterstock_1558797047.jpg"
+                    alt="">
+                <h3>santexnika qurollarini yetkazib berish</h3>
+                <p>Barcha viloyat bo'ylab yetkazish xizmati mavjud</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="portfolio">
+        <h2>Bajarilgan ishlar</h2>
+        <div class="portfolio">
+            <div class="portfolio-item">
+                <img src="https://santexnikka.uz/uploaded_img/unolti16.png">
+            </div>
+            <div class="portfolio-item">
+                <img
+                    src="https://hilolnashr.uz/image/cache/catalog/003-Banner/post/photo_2022-03-01_10-57-26-335x200w.jpg">
+            </div>
+            <div class="portfolio-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwyPfGkc2-njVp-JSrPBoHRZOIZDOmqQFb9g&s">
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Aloqa</h2>
+        <div class="contact-box">
+            <input type="text" placeholder="Ismingiz">
+            <input type="tel" placeholder="Telefon raqam">
+            <textarea rows="4" placeholder="Muammoingizni yozing"></textarea>
+            <button>Yuborish</button>
+        </div>
+    </section>
+
+    <footer>
+        <a href="tel:+998998332737">+998 99 833 27 37</a><br> <br>
+        © 2025 Santexnika Xizmatlari
+    </footer>
+
+</body>
+
+</html>
